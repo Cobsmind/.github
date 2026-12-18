@@ -7,6 +7,8 @@
   ·
   <a href="https://cobsmind.com/en/kaen.html"><strong>KAEN</strong></a>
   ·
+  <a href="https://www.linkedin.com/company/cobsmind-ai"><strong>LinkedIn</strong></a>
+  ·
   <a href="https://github.com/salihtutun"><strong>Follow the founder</strong></a>
   ·
   <a href="mailto:admin@cobsmind.com"><strong>Contact</strong></a>
@@ -71,6 +73,7 @@ Live at **[kaen.cobsmind.com](https://kaen.cobsmind.com)**.
 |---|---|
 | **This org** | Product & platform work for Cobsmind |
 | **Founder** | [@salihtutun](https://github.com/salihtutun) — faculty at WashU Olin; open teaching labs, NEPAR research, press |
+| **LinkedIn** | [Cobsmind AI](https://www.linkedin.com/company/cobsmind-ai) · [Salih Tutun](https://www.linkedin.com/in/drsalihtutun) |
 
 **Follow** [@Cobsmind](https://github.com/Cobsmind) and [@salihtutun](https://github.com/salihtutun) for updates.
 
